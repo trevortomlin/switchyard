@@ -1,0 +1,27 @@
+{
+  "name": "switchyard",
+  "version": "0.1.0",
+  "description": "A self-hosted feature flag service with streaming SDKs, targeting rules, experiments and guarded rollouts",
+  "license": "MIT",
+  "author": "Trevor Tomlin",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "start": "node scripts/dev.js",
+    "dev": "node scripts/dev.js --watch",
+    "build": "node scripts/build.js",
+    "serve": "node server/index.js",
+    "relay": "node relay/index.js",
+    "test": "node --test",
+    "screenshots": "node scripts/screenshots.js",
+    "reset": "node -e \"require('fs').rmSync('data', { recursive: true, force: true })\""
+  },
+  "devDependencies": {
+    "esbuild": "0.28.2",
+    "react": "19.3.1",
+    "react-dom": "19.3.1"
+  }
+}
